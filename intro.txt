@@ -1,0 +1,13 @@
+# Hello World!
+
+This is my first GitHub repository.
+
+## About Me
+- Iam Muhammmad Anshar M
+- IT student
+- From Karur, Tamil Nadu
+- Learning GitHub basics
+
+## Next Steps
+- Add more files
+- Practice branching
